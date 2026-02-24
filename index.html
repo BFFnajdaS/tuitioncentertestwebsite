@@ -1,0 +1,2039 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pusat Tuisyen Akademi Gading - Tuisyen Terbaik di Sungai Buloh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #0f2942;
+            --teal: #0d9488;
+            --teal-light: #14b8a6;
+            --gold: #f59e0b;
+            --cream: #fefce8;
+            --gray-50: #f8fafc;
+            --gray-100: #f1f5f9;
+            --gray-200: #e2e8f0;
+            --gray-600: #475569;
+            --gray-800: #1e293b;
+            --success: #16a34a;
+            --whatsapp: #25D366;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            color: var(--gray-800);
+            line-height: 1.6;
+            background: var(--gray-50);
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Fraunces', serif;
+            line-height: 1.2;
+        }
+
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: white;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+
+        .nav-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+        }
+
+        .logo {
+            font-family: 'Fraunces', serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--navy);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--teal);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--gray-600);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--teal);
+        }
+
+        .nav-cta {
+            background: var(--teal);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: background 0.2s;
+        }
+
+        .nav-cta:hover {
+            background: var(--teal-light);
+        }
+
+        .mobile-menu {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+        }
+
+        .mobile-menu span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: var(--navy);
+            transition: all 0.3s ease;
+        }
+
+        .mobile-menu.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+
+        .mobile-menu.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .mobile-menu.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -5px);
+        }
+
+        .hero {
+            padding: 140px 24px 80px;
+            background: linear-gradient(135deg, var(--navy) 0%, #1a3a5c 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(13,148,136,0.15) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.1);
+            color: var(--gold);
+            padding: 8px 16px;
+            border-radius: 100px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 24px;
+            border: 1px solid rgba(245,158,11,0.3);
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            color: white;
+            margin-bottom: 24px;
+        }
+
+        .hero h1 span {
+            color: var(--teal-light);
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            color: rgba(255,255,255,0.8);
+            margin-bottom: 32px;
+            max-width: 500px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: var(--teal);
+            color: white;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s;
+        }
+
+        .btn-primary:hover {
+            background: var(--teal-light);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            border: 2px solid rgba(255,255,255,0.3);
+            transition: all 0.2s;
+        }
+
+        .btn-secondary:hover {
+            border-color: white;
+            background: rgba(255,255,255,0.1);
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-top: 48px;
+        }
+
+        .stat {
+            text-align: center;
+            padding: 20px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .stat-number {
+            font-family: 'Fraunces', serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--gold);
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.7);
+            margin-top: 4px;
+        }
+
+        .hero-image {
+            position: relative;
+        }
+
+        .hero-card {
+            background: white;
+            border-radius: 16px;
+            padding: 32px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+        }
+
+        .hero-card-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .hero-card-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--cream);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .hero-card h3 {
+            font-size: 1.1rem;
+            color: var(--navy);
+        }
+
+        .hero-card p {
+            font-size: 0.85rem;
+            color: var(--gray-600);
+        }
+
+        .result-preview {
+            background: var(--gray-50);
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        .result-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--gray-200);
+        }
+
+        .result-item:last-child {
+            border-bottom: none;
+        }
+
+        .result-subject {
+            font-weight: 500;
+        }
+
+        .result-grade {
+            background: var(--success);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 100px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .subjects {
+            padding: 100px 24px;
+            background: white;
+        }
+
+        .section-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-label {
+            color: var(--teal);
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--navy);
+            margin-bottom: 16px;
+        }
+
+        .section-header p {
+            color: var(--gray-600);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .exam-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 48px;
+            flex-wrap: wrap;
+        }
+
+        .exam-tab {
+            padding: 12px 24px;
+            border-radius: 100px;
+            border: 2px solid var(--gray-200);
+            background: white;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.95rem;
+        }
+
+        .exam-tab:hover {
+            border-color: var(--teal);
+            color: var(--teal);
+        }
+
+        .exam-tab.active {
+            background: var(--teal);
+            border-color: var(--teal);
+            color: white;
+        }
+
+        .subjects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .subject-card {
+            background: var(--gray-50);
+            border-radius: 16px;
+            padding: 32px;
+            border: 1px solid var(--gray-100);
+            transition: all 0.3s;
+        }
+
+        .subject-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.08);
+            border-color: var(--teal);
+        }
+
+        .subject-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+
+        .subject-icon.math { background: #fef3c7; }
+        .subject-icon.science { background: #d1fae5; }
+        .subject-icon.english { background: #dbeafe; }
+        .subject-icon.bm { background: #fce7f3; }
+        .subject-icon.add-math { background: #e0e7ff; }
+        .subject-icon.physics { background: #ccfbf1; }
+        .subject-icon.chemistry { background: #fef9c3; }
+        .subject-icon.biology { background: #dcfce7; }
+
+        .subject-card h3 {
+            font-size: 1.25rem;
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+
+        .subject-card p {
+            color: var(--gray-600);
+            font-size: 0.9rem;
+            margin-bottom: 16px;
+        }
+
+        .subject-levels {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .level-tag {
+            background: white;
+            padding: 4px 12px;
+            border-radius: 100px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--gray-600);
+            border: 1px solid var(--gray-200);
+        }
+
+        .results {
+            padding: 100px 24px;
+            background: var(--navy);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .results::before {
+            content: '';
+            position: absolute;
+            bottom: -20%;
+            left: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(245,158,11,0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .results .section-header h2 {
+            color: white;
+        }
+
+        .results .section-header p {
+            color: rgba(255,255,255,0.7);
+        }
+
+        .results-highlight {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-bottom: 60px;
+        }
+
+        .highlight-card {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px;
+            padding: 32px;
+            text-align: center;
+        }
+
+        .highlight-number {
+            font-family: 'Fraunces', serif;
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--gold);
+            margin-bottom: 8px;
+        }
+
+        .highlight-label {
+            color: rgba(255,255,255,0.8);
+            font-size: 0.95rem;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 24px;
+        }
+
+        .testimonial-card {
+            background: white;
+            border-radius: 16px;
+            padding: 32px;
+        }
+
+        .testimonial-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .testimonial-avatar {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--teal) 0%, var(--teal-light) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .testimonial-info h4 {
+            font-size: 1rem;
+            color: var(--navy);
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 600;
+        }
+
+        .testimonial-info p {
+            font-size: 0.85rem;
+            color: var(--gray-600);
+        }
+
+        .testimonial-content {
+            color: var(--gray-600);
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .testimonial-result {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--cream);
+            padding: 8px 16px;
+            border-radius: 8px;
+        }
+
+        .testimonial-result span:first-child {
+            font-size: 0.85rem;
+            color: var(--gray-600);
+        }
+
+        .testimonial-result strong {
+            color: var(--success);
+            font-weight: 700;
+        }
+
+        .whatsapp-screenshot {
+            background: #e5ddd5;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 16px;
+        }
+
+        .whatsapp-message {
+            background: white;
+            padding: 12px 16px;
+            border-radius: 8px;
+            margin-bottom: 8px;
+            max-width: 85%;
+            position: relative;
+            box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+        }
+
+        .whatsapp-message.sent {
+            background: #dcf8c6;
+            margin-left: auto;
+        }
+
+        .whatsapp-message p {
+            font-size: 0.9rem;
+            color: #303030;
+            margin: 0;
+        }
+
+        .whatsapp-time {
+            font-size: 0.7rem;
+            color: #999;
+            text-align: right;
+            margin-top: 4px;
+        }
+
+        .teachers {
+            padding: 100px 24px;
+            background: white;
+        }
+
+        .teachers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 32px;
+        }
+
+        .teacher-card {
+            text-align: center;
+        }
+
+        .teacher-image {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            margin: 0 auto 24px;
+            background: linear-gradient(135deg, var(--gray-100) 0%, var(--gray-200) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            border: 4px solid white;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+        }
+
+        .teacher-card h3 {
+            font-size: 1.25rem;
+            color: var(--navy);
+            margin-bottom: 4px;
+        }
+
+        .teacher-role {
+            color: var(--teal);
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 12px;
+        }
+
+        .teacher-bio {
+            color: var(--gray-600);
+            font-size: 0.9rem;
+            max-width: 280px;
+            margin: 0 auto;
+        }
+
+        .teacher-credentials {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            margin-top: 16px;
+            flex-wrap: wrap;
+        }
+
+        .credential {
+            background: var(--gray-50);
+            padding: 6px 12px;
+            border-radius: 100px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            color: var(--gray-600);
+        }
+
+        .schedule {
+            padding: 100px 24px;
+            background: var(--gray-50);
+        }
+
+        .schedule-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 400px;
+            gap: 48px;
+            align-items: start;
+        }
+
+        .schedule-table-wrapper {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .schedule-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .schedule-table th {
+            background: var(--navy);
+            color: white;
+            padding: 16px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        .schedule-table td {
+            padding: 16px;
+            border-bottom: 1px solid var(--gray-100);
+        }
+
+        .schedule-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .schedule-table tr:hover {
+            background: var(--gray-50);
+        }
+
+        .schedule-day {
+            font-weight: 600;
+            color: var(--navy);
+        }
+
+        .schedule-time {
+            color: var(--gray-600);
+        }
+
+        .schedule-subject {
+            font-weight: 500;
+        }
+
+        .schedule-level {
+            font-size: 0.8rem;
+            color: var(--teal);
+            background: rgba(13,148,136,0.1);
+            padding: 4px 10px;
+            border-radius: 100px;
+            display: inline-block;
+        }
+
+        .trial-form {
+            background: white;
+            border-radius: 16px;
+            padding: 32px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .trial-form h3 {
+            font-size: 1.5rem;
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+
+        .trial-form > p {
+            color: var(--gray-600);
+            margin-bottom: 24px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 8px;
+            color: var(--gray-800);
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid var(--gray-200);
+            border-radius: 8px;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 1rem;
+            transition: border-color 0.2s;
+            background: white;
+            color: var(--gray-800);
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+        }
+
+        .form-group select {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23475569' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 16px center;
+            padding-right: 40px;
+            cursor: pointer;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--teal);
+        }
+
+        .trial-form button {
+            width: 100%;
+            background: var(--teal);
+            color: white;
+            padding: 16px;
+            border: none;
+            border-radius: 8px;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .trial-form button:hover {
+            background: var(--teal-light);
+        }
+
+        .form-note {
+            text-align: center;
+            margin-top: 16px;
+            font-size: 0.85rem;
+            color: var(--gray-600);
+        }
+
+        .fees {
+            padding: 100px 24px;
+            background: white;
+        }
+
+        .fees-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+
+        .fee-card {
+            border: 2px solid var(--gray-200);
+            border-radius: 16px;
+            padding: 32px;
+            transition: all 0.3s;
+        }
+
+        .fee-card:hover {
+            border-color: var(--teal);
+        }
+
+        .fee-card.popular {
+            border-color: var(--teal);
+            position: relative;
+        }
+
+        .popular-badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--teal);
+            color: white;
+            padding: 6px 16px;
+            border-radius: 100px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .fee-header {
+            text-align: center;
+            margin-bottom: 24px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid var(--gray-200);
+        }
+
+        .fee-level {
+            font-size: 0.9rem;
+            color: var(--teal);
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .fee-header h3 {
+            font-size: 1.5rem;
+            color: var(--navy);
+            margin-bottom: 16px;
+        }
+
+        .fee-price {
+            font-family: 'Fraunces', serif;
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--navy);
+        }
+
+        .fee-price span {
+            font-size: 1rem;
+            font-weight: 400;
+            color: var(--gray-600);
+        }
+
+        .fee-features {
+            list-style: none;
+        }
+
+        .fee-features li {
+            padding: 12px 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--gray-600);
+        }
+
+        .fee-features li::before {
+            content: '✓';
+            color: var(--success);
+            font-weight: 700;
+        }
+
+        .fee-cta {
+            display: block;
+            text-align: center;
+            margin-top: 24px;
+            padding: 14px;
+            background: var(--gray-50);
+            color: var(--navy);
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+
+        .fee-cta:hover {
+            background: var(--teal);
+            color: white;
+        }
+
+        .fee-card.popular .fee-cta {
+            background: var(--teal);
+            color: white;
+        }
+
+        .fee-card.popular .fee-cta:hover {
+            background: var(--teal-light);
+        }
+
+        .contact {
+            padding: 100px 24px;
+            background: var(--gray-50);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+        }
+
+        .contact-info h2 {
+            font-size: 2rem;
+            color: var(--navy);
+            margin-bottom: 16px;
+        }
+
+        .contact-info > p {
+            color: var(--gray-600);
+            margin-bottom: 32px;
+        }
+
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .contact-icon {
+            width: 48px;
+            height: 48px;
+            background: white;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            flex-shrink: 0;
+        }
+
+        .contact-method h4 {
+            font-size: 0.85rem;
+            color: var(--gray-600);
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 500;
+            margin-bottom: 4px;
+        }
+
+        .contact-method p {
+            color: var(--navy);
+            font-weight: 600;
+        }
+
+        .whatsapp-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: var(--whatsapp);
+            color: white;
+            padding: 16px 32px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-top: 32px;
+            transition: all 0.2s;
+            box-shadow: 0 4px 12px rgba(37,211,102,0.3);
+        }
+
+        .whatsapp-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(37,211,102,0.4);
+        }
+
+        .whatsapp-btn svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        .map-container {
+            border-radius: 16px;
+            overflow: hidden;
+            height: 400px;
+            background: var(--gray-200);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .footer {
+            background: var(--navy);
+            color: white;
+            padding: 60px 24px 24px;
+        }
+
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 48px;
+            margin-bottom: 48px;
+        }
+
+        .footer-brand .logo {
+            color: white;
+            font-size: 1.75rem;
+            margin-bottom: 16px;
+            display: inline-block;
+        }
+
+        .footer-brand p {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        .footer-column h4 {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: rgba(255,255,255,0.5);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column li {
+            margin-bottom: 12px;
+        }
+
+        .footer-column a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .footer-column a:hover {
+            color: var(--teal-light);
+        }
+
+        .footer-bottom {
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            text-align: center;
+            color: rgba(255,255,255,0.5);
+            font-size: 0.9rem;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            width: 60px;
+            height: 60px;
+            background: var(--whatsapp);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 16px rgba(37,211,102,0.4);
+            z-index: 999;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37,211,102,0.5);
+        }
+
+        .whatsapp-float svg {
+            width: 32px;
+            height: 32px;
+            fill: white;
+        }
+
+        .google-rating {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255,255,255,0.1);
+            padding: 8px 16px;
+            border-radius: 100px;
+            margin-top: 16px;
+        }
+
+        .google-rating .stars {
+            color: var(--gold);
+            font-size: 1.1rem;
+        }
+
+        .google-rating .rating-text {
+            color: rgba(255,255,255,0.8);
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-inner {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero p {
+                margin: 0 auto 32px;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-stats {
+                max-width: 500px;
+                margin: 48px auto 0;
+            }
+
+            .hero-image {
+                display: none;
+            }
+
+            .results-highlight {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .schedule-wrapper {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .nav-links.active {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 72px;
+                left: 0;
+                right: 0;
+                background: white;
+                padding: 16px 24px;
+                gap: 0;
+                box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+                border-top: 1px solid var(--gray-100);
+            }
+
+            .nav-links.active li {
+                border-bottom: 1px solid var(--gray-100);
+            }
+
+            .nav-links.active li:last-child {
+                border-bottom: none;
+            }
+
+            .nav-links.active a {
+                display: block;
+                padding: 14px 0;
+                font-size: 1rem;
+                color: var(--gray-800);
+            }
+
+            .nav-links.active a:hover {
+                color: var(--teal);
+            }
+
+            .nav-cta {
+                display: none;
+            }
+
+            .mobile-menu {
+                display: flex;
+            }
+
+            .hero {
+                padding: 120px 24px 60px;
+            }
+
+            .hero h1 {
+                font-size: 2.25rem;
+            }
+
+            .hero-stats {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .stat {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 16px;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+
+            .results-highlight {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .btn-primary, .btn-secondary {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .exam-tabs {
+                gap: 8px;
+            }
+
+            .exam-tab {
+                padding: 10px 16px;
+                font-size: 0.85rem;
+            }
+
+            .highlight-number {
+                font-size: 2.25rem;
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-content, .hero-card {
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .hero-card {
+            animation-delay: 0.2s;
+        }
+
+        body.menu-open {
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="#" class="logo">Akademi <span>Gading</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#subjects">Subjek</a></li>
+                <li><a href="#results">Keputusan</a></li>
+                <li><a href="#teachers">Guru</a></li>
+                <li><a href="#schedule">Jadual</a></li>
+                <li><a href="#fees">Yuran</a></li>
+                <li><a href="#contact">Hubungi</a></li>
+            </ul>
+            <a href="https://wa.me/60193630725?text=Assalamualaikum,%20saya%20berminat%20dengan%20kelas%20tuisyen%20di%20Akademi%20Gading" class="nav-cta" target="_blank">WhatsApp Kami</a>
+            <button class="mobile-menu" id="mobileMenu" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-inner">
+            <div class="hero-content">
+                <div class="hero-badge">⭐ Rated 5.0 di Google — Dipercayai Ibu Bapa Sungai Buloh</div>
+                <h1>Pusat Tuisyen <span>Akademi Gading</span></h1>
+                <p>Pusat tuisyen terbaik di Sungai Buloh. Membantu pelajar mencapai keputusan cemerlang dalam SPM, PT3 & UPSR dengan kaedah pengajaran yang terbukti berkesan.</p>
+                <div class="hero-buttons">
+                    <a href="https://wa.me/60193630725?text=Assalamualaikum,%20saya%20berminat%20dengan%20kelas%20tuisyen%20di%20Akademi%20Gading" class="btn-primary" target="_blank">
+                        WhatsApp Sekarang
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="#subjects" class="btn-secondary">Lihat Subjek</a>
+                </div>
+                <div class="google-rating">
+                    <span class="stars">★★★★★</span>
+                    <span class="rating-text">5.0 — 50 ulasan di Google</span>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">5.0</div>
+                        <div class="stat-label">Rating Google</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Ulasan Positif</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">Sg Buloh</div>
+                        <div class="stat-label">Kampung Cempedak</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-card-icon">📊</div>
+                        <div>
+                            <h3>Keputusan Pelajar Kami</h3>
+                            <p>SPM & PT3</p>
+                        </div>
+                    </div>
+                    <div class="result-preview">
+                        <div class="result-item">
+                            <span class="result-subject">Matematik</span>
+                            <span class="result-grade">A+</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-subject">Sains</span>
+                            <span class="result-grade">A</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-subject">Bahasa Melayu</span>
+                            <span class="result-grade">A+</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-subject">Bahasa Inggeris</span>
+                            <span class="result-grade">A</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subjects Section -->
+    <section class="subjects" id="subjects">
+        <div class="section-inner">
+            <div class="section-header">
+                <div class="section-label">Apa Yang Kami Ajar</div>
+                <h2>Subjek Ditawarkan</h2>
+                <p>Liputan menyeluruh untuk semua peperiksaan utama dengan guru pakar bagi setiap subjek.</p>
+            </div>
+
+            <div class="exam-tabs">
+                <button class="exam-tab active">Semua</button>
+                <button class="exam-tab">UPSR</button>
+                <button class="exam-tab">PT3</button>
+                <button class="exam-tab">SPM</button>
+            </div>
+
+            <div class="subjects-grid">
+                <div class="subject-card">
+                    <div class="subject-icon math">📐</div>
+                    <h3>Matematik</h3>
+                    <p>Bina asas yang kukuh dari aritmetik asas hingga teknik penyelesaian masalah yang kompleks.</p>
+                    <div class="subject-levels">
+                        <span class="level-tag">UPSR</span>
+                        <span class="level-tag">PT3</span>
+                        <span class="level-tag">SPM</span>
+                    </div>
+                </div>
+
+                <div class="subject-card">
+                    <div class="subject-icon add-math">∑</div>
+                    <h3>Matematik Tambahan</h3>
+                    <p>Kuasai kalkulus, trigonometri & persamaan kompleks dengan pendekatan langkah demi langkah.</p>
+                    <div class="subject-levels">
+                        <span class="level-tag">SPM</span>
+                    </div>
+                </div>
+
+                <div class="subject-card">
+                    <div class="subject-icon science">🔬</div>
+                    <h3>Sains</h3>
+                    <p>Pembelajaran hands-on dengan eksperimen dan aplikasi konsep saintifik di dunia sebenar.</p>
+                    <div class="subject-levels">
+                        <span class="level-tag">UPSR</span>
+                        <span class="level-tag">PT3</span>
+                    </div>
+                </div>
+
+                <div class="subject-card">
+                    <div class="subject-icon physics">⚡</div>
+                    <h3>Fizik</h3>
+                    <p>Fahami hukum alam melalui contoh praktikal dan teknik peperiksaan yang berkesan.</p>
+                    <div class="subject-levels">
+                        <span class="level-tag">SPM</span>
+                    </div>
+                </div>
+
+                <div class="subject-card">
+                    <div class="subject-icon chemistry">🧪</div>
+                    <h3>Kimia</h3>
+                    <p>Dari jadual berkala ke kimia organik, belajar melalui visualisasi dan latihan.</p>
+                    <div class="subject-levels">
+                        <span class="level-tag">SPM</span>
+                    </div>
+                </div>
+
+                <div class="subject-card">
+                    <div class="subject-icon biology">🧬</div>
+                    <h3>Biologi</h3>
+                    <p>Terokai sains hayat dengan gambarajah terperinci dan ulangkaji fokus peperiksaan.</p>
+                    <div class="subject-levels">
+                        <span class="level-tag">SPM</span>
+                    </div>
+                </div>
+
+                <div class="subject-card">
+                    <div class="subject-icon english">📚</div>
+                    <h3>Bahasa Inggeris</h3>
+                    <p>Tingkatkan kemahiran membaca, menulis & bertutur untuk kejayaan peperiksaan.</p>
+                    <div class="subject-levels">
+                        <span class="level-tag">UPSR</span>
+                        <span class="level-tag">PT3</span>
+                        <span class="level-tag">SPM</span>
+                    </div>
+                </div>
+
+                <div class="subject-card">
+                    <div class="subject-icon bm">🇲🇾</div>
+                    <h3>Bahasa Melayu</h3>
+                    <p>Kuasai tatabahasa, karangan dan komsas dengan bahan pembelajaran berstruktur.</p>
+                    <div class="subject-levels">
+                        <span class="level-tag">UPSR</span>
+                        <span class="level-tag">PT3</span>
+                        <span class="level-tag">SPM</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results" id="results">
+        <div class="section-inner">
+            <div class="section-header">
+                <div class="section-label">Rekod Terbukti</div>
+                <h2>Kejayaan Pelajar Kami</h2>
+                <p>Keputusan sebenar daripada pelajar sebenar. Sebab itulah ibu bapa percaya kepada kami.</p>
+            </div>
+
+            <div class="results-highlight">
+                <div class="highlight-card">
+                    <div class="highlight-number">5.0</div>
+                    <div class="highlight-label">Rating Google</div>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-number">50+</div>
+                    <div class="highlight-label">Ulasan Ibu Bapa</div>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-number">A+</div>
+                    <div class="highlight-label">Keputusan Pelajar</div>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-number">98%</div>
+                    <div class="highlight-label">Ibu Bapa Berpuas Hati</div>
+                </div>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">NA</div>
+                        <div class="testimonial-info">
+                            <h4>Puan Noraini</h4>
+                            <p>Ibu kepada Ahmad (SPM)</p>
+                        </div>
+                    </div>
+                    <p class="testimonial-content">"Anak saya lemah dalam Add Math, hampir gagal. Selepas belajar di Akademi Gading, dia dapat A dalam SPM. Cara pengajaran di sini memang berkesan. Terima kasih cikgu!"</p>
+                    <div class="testimonial-result">
+                        <span>Add Math:</span>
+                        <strong>D → A</strong>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">FS</div>
+                        <div class="testimonial-info">
+                            <h4>Encik Faizal</h4>
+                            <p>Bapa kepada Sarah (PT3)</p>
+                        </div>
+                    </div>
+                    <p class="testimonial-content">"Guru-guru di sini sangat dedikasi. Ada kelas tambahan sebelum peperiksaan dan sentiasa boleh tanya melalui WhatsApp. Sarah meningkat dari C ke A dalam Sains. Sangat disyorkan!"</p>
+                    <div class="testimonial-result">
+                        <span>Sains:</span>
+                        <strong>C → A</strong>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">ZA</div>
+                        <div class="testimonial-info">
+                            <h4>Puan Zaleha</h4>
+                            <p>Ibu kepada Nurul (PT3)</p>
+                        </div>
+                    </div>
+                    <div class="whatsapp-screenshot">
+                        <div class="whatsapp-message">
+                            <p>Cikgu, terima kasih banyak! Nurul dapat straight A's dalam PT3! 😭🙏</p>
+                            <div class="whatsapp-time">10:32 AM</div>
+                        </div>
+                        <div class="whatsapp-message sent">
+                            <p>Alhamdulillah! Nurul memang rajin. Dia layak dapat! 🎉</p>
+                            <div class="whatsapp-time">10:35 AM</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teachers Section -->
+    <section class="teachers" id="teachers">
+        <div class="section-inner">
+            <div class="section-header">
+                <div class="section-label">Guru Berpengalaman</div>
+                <h2>Tenaga Pengajar Kami</h2>
+                <p>Pendidik berpengalaman dengan rekod terbukti dalam membantu pelajar mencapai kecemerlangan.</p>
+            </div>
+
+            <div class="teachers-grid">
+                <div class="teacher-card">
+                    <div class="teacher-image">👨‍🏫</div>
+                    <h3>Cikgu Ahmad</h3>
+                    <p class="teacher-role">Matematik & Add Math</p>
+                    <p class="teacher-bio">Berpengalaman mengajar Matematik dan Add Math. Ramai pelajar berjaya skor A dalam SPM.</p>
+                    <div class="teacher-credentials">
+                        <span class="credential">Guru Berpengalaman</span>
+                        <span class="credential">Pakar Matematik</span>
+                    </div>
+                </div>
+
+                <div class="teacher-card">
+                    <div class="teacher-image">👩‍🏫</div>
+                    <h3>Cikgu Siti</h3>
+                    <p class="teacher-role">Sains & Biologi</p>
+                    <p class="teacher-bio">Pakar dalam Sains dan Biologi. Pelajar konsisten mencapai keputusan cemerlang.</p>
+                    <div class="teacher-credentials">
+                        <span class="credential">Pakar Sains</span>
+                        <span class="credential">Guru Dedikasi</span>
+                    </div>
+                </div>
+
+                <div class="teacher-card">
+                    <div class="teacher-image">👨‍🏫</div>
+                    <h3>Cikgu Hafiz</h3>
+                    <p class="teacher-role">Bahasa Melayu & Sejarah</p>
+                    <p class="teacher-bio">Pakar dalam karangan dan komsas. Berpengalaman dengan pelajar SPM dan PT3.</p>
+                    <div class="teacher-credentials">
+                        <span class="credential">Pakar BM</span>
+                        <span class="credential">Guru Berdedikasi</span>
+                    </div>
+                </div>
+
+                <div class="teacher-card">
+                    <div class="teacher-image">👩‍🏫</div>
+                    <h3>Cikgu Nurul</h3>
+                    <p class="teacher-role">Bahasa Inggeris</p>
+                    <p class="teacher-bio">Pengkhususan dalam penulisan esei dan kemahiran komunikasi. Membantu pelajar lemah jadi cemerlang.</p>
+                    <div class="teacher-credentials">
+                        <span class="credential">Pakar English</span>
+                        <span class="credential">Guru Sabar</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="schedule" id="schedule">
+        <div class="section-inner">
+            <div class="section-header">
+                <div class="section-label">Jadual Kelas</div>
+                <h2>Waktu Kelas Mingguan</h2>
+                <p>Masa yang fleksibel untuk disesuaikan dengan jadual sekolah anak anda.</p>
+            </div>
+
+            <div class="schedule-wrapper">
+                <div class="schedule-table-wrapper">
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>Hari</th>
+                                <th>Masa</th>
+                                <th>Subjek</th>
+                                <th>Tahap</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="schedule-day">Isnin</td>
+                                <td class="schedule-time">3:00 PM - 5:00 PM</td>
+                                <td class="schedule-subject">Matematik</td>
+                                <td><span class="schedule-level">PT3</span></td>
+                            </tr>
+                            <tr>
+                                <td class="schedule-day">Isnin</td>
+                                <td class="schedule-time">5:30 PM - 7:30 PM</td>
+                                <td class="schedule-subject">Matematik Tambahan</td>
+                                <td><span class="schedule-level">SPM</span></td>
+                            </tr>
+                            <tr>
+                                <td class="schedule-day">Selasa</td>
+                                <td class="schedule-time">3:00 PM - 5:00 PM</td>
+                                <td class="schedule-subject">Sains</td>
+                                <td><span class="schedule-level">PT3</span></td>
+                            </tr>
+                            <tr>
+                                <td class="schedule-day">Selasa</td>
+                                <td class="schedule-time">5:30 PM - 7:30 PM</td>
+                                <td class="schedule-subject">Fizik</td>
+                                <td><span class="schedule-level">SPM</span></td>
+                            </tr>
+                            <tr>
+                                <td class="schedule-day">Rabu</td>
+                                <td class="schedule-time">3:00 PM - 5:00 PM</td>
+                                <td class="schedule-subject">Bahasa Inggeris</td>
+                                <td><span class="schedule-level">Semua</span></td>
+                            </tr>
+                            <tr>
+                                <td class="schedule-day">Rabu</td>
+                                <td class="schedule-time">5:30 PM - 7:30 PM</td>
+                                <td class="schedule-subject">Kimia</td>
+                                <td><span class="schedule-level">SPM</span></td>
+                            </tr>
+                            <tr>
+                                <td class="schedule-day">Khamis</td>
+                                <td class="schedule-time">3:00 PM - 5:00 PM</td>
+                                <td class="schedule-subject">Bahasa Melayu</td>
+                                <td><span class="schedule-level">PT3</span></td>
+                            </tr>
+                            <tr>
+                                <td class="schedule-day">Khamis</td>
+                                <td class="schedule-time">5:30 PM - 7:30 PM</td>
+                                <td class="schedule-subject">Biologi</td>
+                                <td><span class="schedule-level">SPM</span></td>
+                            </tr>
+                            <tr>
+                                <td class="schedule-day">Sabtu</td>
+                                <td class="schedule-time">9:00 AM - 11:00 AM</td>
+                                <td class="schedule-subject">Matematik</td>
+                                <td><span class="schedule-level">UPSR</span></td>
+                            </tr>
+                            <tr>
+                                <td class="schedule-day">Sabtu</td>
+                                <td class="schedule-time">11:30 AM - 1:30 PM</td>
+                                <td class="schedule-subject">Sains</td>
+                                <td><span class="schedule-level">UPSR</span></td>
+                            </tr>
+                            <tr>
+                                <td class="schedule-day">Ahad</td>
+                                <td class="schedule-time">10:00 AM - 12:00 PM</td>
+                                <td class="schedule-subject">Kelas Ulangkaji</td>
+                                <td><span class="schedule-level">SPM</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="trial-form" id="trial">
+                    <h3>Daftar Kelas Percubaan</h3>
+                    <p>Cuba satu kelas sebelum anda komit. Percuma, tiada bayaran.</p>
+                    
+                    <form>
+                        <div class="form-group">
+                            <label>Nama Ibu/Bapa</label>
+                            <input type="text" placeholder="Masukkan nama penuh" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Nombor WhatsApp</label>
+                            <input type="tel" placeholder="cth: 012-345 6789" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Nama Pelajar</label>
+                            <input type="text" placeholder="Masukkan nama pelajar" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Tahap Semasa</label>
+                            <select required>
+                                <option value="">Pilih tahap</option>
+                                <option value="upsr">UPSR (Tahun 4-6)</option>
+                                <option value="pt3">PT3 (Tingkatan 1-3)</option>
+                                <option value="spm">SPM (Tingkatan 4-5)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Subjek Diminati</label>
+                            <select required>
+                                <option value="">Pilih subjek</option>
+                                <option value="math">Matematik</option>
+                                <option value="add-math">Matematik Tambahan</option>
+                                <option value="physics">Fizik</option>
+                                <option value="chemistry">Kimia</option>
+                                <option value="biology">Biologi</option>
+                                <option value="english">Bahasa Inggeris</option>
+                                <option value="bm">Bahasa Melayu</option>
+                            </select>
+                        </div>
+                        <button type="submit">Daftar Kelas Percubaan</button>
+                        <p class="form-note">Kami akan WhatsApp anda dalam 24 jam</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fees Section -->
+    <section class="fees" id="fees">
+        <div class="section-inner">
+            <div class="section-header">
+                <div class="section-label">Harga Telus</div>
+                <h2>Yuran Bulanan</h2>
+                <p>Harga berpatutan tanpa caj tersembunyi. Bayar bulanan tanpa kontrak.</p>
+            </div>
+
+            <div class="fees-grid">
+                <div class="fee-card">
+                    <div class="fee-header">
+                        <div class="fee-level">Sekolah Rendah</div>
+                        <h3>Pakej UPSR</h3>
+                        <div class="fee-price">RM150<span>/subjek/bulan</span></div>
+                    </div>
+                    <ul class="fee-features">
+                        <li>8 kelas sebulan (2x seminggu)</li>
+                        <li>Sesi 2 jam</li>
+                        <li>Buku latihan disediakan</li>
+                        <li>Sokongan WhatsApp</li>
+                        <li>Laporan kemajuan</li>
+                    </ul>
+                    <a href="https://wa.me/60193630725?text=Assalamualaikum,%20saya%20berminat%20dengan%20Pakej%20UPSR" class="fee-cta" target="_blank">Hubungi Kami</a>
+                </div>
+
+                <div class="fee-card popular">
+                    <span class="popular-badge">Paling Popular</span>
+                    <div class="fee-header">
+                        <div class="fee-level">Sekolah Menengah</div>
+                        <h3>Pakej SPM</h3>
+                        <div class="fee-price">RM200<span>/subjek/bulan</span></div>
+                    </div>
+                    <ul class="fee-features">
+                        <li>8 kelas sebulan (2x seminggu)</li>
+                        <li>Sesi 2 jam</li>
+                        <li>Kertas soalan tahun lepas & nota</li>
+                        <li>Kelas ulangkaji percuma</li>
+                        <li>Sokongan WhatsApp</li>
+                        <li>Laporan kemajuan bulanan</li>
+                    </ul>
+                    <a href="https://wa.me/60193630725?text=Assalamualaikum,%20saya%20berminat%20dengan%20Pakej%20SPM" class="fee-cta" target="_blank">Hubungi Kami</a>
+                </div>
+
+                <div class="fee-card">
+                    <div class="fee-header">
+                        <div class="fee-level">Menengah Rendah</div>
+                        <h3>Pakej PT3</h3>
+                        <div class="fee-price">RM180<span>/subjek/bulan</span></div>
+                    </div>
+                    <ul class="fee-features">
+                        <li>8 kelas sebulan (2x seminggu)</li>
+                        <li>Sesi 2 jam</li>
+                        <li>Kertas soalan & nota</li>
+                        <li>Saiz kelas kecil</li>
+                        <li>Kelas tambahan sebelum exam</li>
+                        <li>Sokongan WhatsApp</li>
+                    </ul>
+                    <a href="https://wa.me/60193630725?text=Assalamualaikum,%20saya%20berminat%20dengan%20Pakej%20PT3" class="fee-cta" target="_blank">Hubungi Kami</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="section-inner">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Hubungi Kami</h2>
+                    <p>Ada soalan? Kami sedia membantu. Hubungi melalui WhatsApp untuk respons terpantas.</p>
+
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4>Lokasi</h4>
+                                <p>Jln Kuala Selangor, Kampung Cempedak, 47000 Sungai Buloh, Selangor</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h4>Telefon</h4>
+                                <p>019-363 0725</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-icon">📱</div>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p>019-363 0725</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-icon">🕐</div>
+                            <div>
+                                <h4>Waktu Operasi</h4>
+                                <p>Isnin-Jumaat: 2PM-9PM | Sabtu-Ahad: 9AM-5PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/60193630725?text=Assalamualaikum,%20saya%20berminat%20dengan%20kelas%20tuisyen%20di%20Akademi%20Gading" class="whatsapp-btn" target="_blank">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                        WhatsApp Kami Sekarang
+                    </a>
+                </div>
+
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3983.5!2d101.6!3d3.2!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sKampung%20Cempedak%2C%20Sungai%20Buloh!5e0!3m2!1sen!2smy!4v1234567890" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">Akademi <span>Gading</span></a>
+                    <p>Membantu pelajar di Sungai Buloh dan sekitarnya mencapai kecemerlangan akademik. Dipercayai oleh ibu bapa di Kampung Cempedak dan kawasan sekitar.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Pautan</h4>
+                    <ul>
+                        <li><a href="#subjects">Subjek</a></li>
+                        <li><a href="#results">Keputusan</a></li>
+                        <li><a href="#teachers">Guru</a></li>
+                        <li><a href="#schedule">Jadual</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Tahap</h4>
+                    <ul>
+                        <li><a href="#">Kelas UPSR</a></li>
+                        <li><a href="#">Kelas PT3</a></li>
+                        <li><a href="#">Kelas SPM</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Hubungi</h4>
+                    <ul>
+                        <li><a href="tel:0193630725">019-363 0725</a></li>
+                        <li><a href="https://wa.me/60193630725">WhatsApp Kami</a></li>
+                        <li><a href="#contact">Peta Lokasi</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Pusat Tuisyen Akademi Gading. Hak cipta terpelihara.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/60193630725?text=Assalamualaikum,%20saya%20berminat%20dengan%20kelas%20tuisyen%20di%20Akademi%20Gading" class="whatsapp-float" target="_blank" title="WhatsApp Kami">
+        <svg viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <script>
+        const mobileMenu = document.getElementById('mobileMenu');
+        const navLinks = document.getElementById('navLinks');
+
+        mobileMenu.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            navLinks.classList.toggle('active');
+            document.body.classList.toggle('menu-open');
+        });
+
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                navLinks.classList.remove('active');
+                document.body.classList.remove('menu-open');
+            });
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!mobileMenu.contains(e.target) && !navLinks.contains(e.target)) {
+                mobileMenu.classList.remove('active');
+                navLinks.classList.remove('active');
+                document.body.classList.remove('menu-open');
+            }
+        });
+
+        document.querySelectorAll('.exam-tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                document.querySelectorAll('.exam-tab').forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+            });
+        });
+
+        document.querySelector('.trial-form form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            window.open('https://wa.me/60193630725?text=Assalamualaikum,%20saya%20ingin%20mendaftar%20kelas%20percubaan%20di%20Akademi%20Gading', '_blank');
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
